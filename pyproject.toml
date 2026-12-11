@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-tool-poisoning-scanner"
+version = "0.1.0"
+description = "Scans MCP tool descriptions, parameter schemas, and annotations for hidden prompt injections, invisible Unicode tag directives, and cross-tool shadowing"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-tool-poisoning-scanner = "mcp_tool_poisoning_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_tool_poisoning_scanner*"]
